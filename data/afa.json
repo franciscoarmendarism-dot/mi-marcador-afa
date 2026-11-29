@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T01:44:35.472615+00:00",
+  "generated_at": "2026-11-29T11:11:19.110365+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
         {
-          "home": "Independiente\n45'\nInstituto",
+          "home": "Independiente\nFinal\nInstituto",
           "away": "River",
           "score": "0-1",
           "meta": "resultado"
@@ -51,12 +51,6 @@
           "meta": "resultado"
         },
         {
-          "home": "Final\nGimnasia y Esgrima",
-          "away": "Dep. Madryn",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
           "home": "11\nFinal\nGimnasia y Tiro",
           "away": "Tristan Suárez",
           "score": "0-0",
@@ -79,9 +73,26 @@
           "away": "Colón",
           "score": "0-1",
           "meta": "resultado"
+        },
+        {
+          "home": "Global",
+          "away": "Dep. Madryn",
+          "score": "0-0",
+          "meta": "resultado"
         }
       ],
-      "next": []
+      "next": [
+        {
+          "home": "00\nColón",
+          "away": "Tristan Suárez",
+          "meta": "próximo · 06:00"
+        },
+        {
+          "home": "Global 0",
+          "away": "0\nDep. Madryn",
+          "meta": "próximo · 06:00"
+        }
+      ]
     },
     "metro": {
       "results": [

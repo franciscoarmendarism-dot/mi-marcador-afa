@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:11:19.110365+00:00",
+  "generated_at": "2026-11-29T19:39:41.582936+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
@@ -51,6 +51,12 @@
           "meta": "resultado"
         },
         {
+          "home": "Final\nGimnasia y Esgrima",
+          "away": "Dep. Madryn",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
           "home": "11\nFinal\nGimnasia y Tiro",
           "away": "Tristan Suárez",
           "score": "0-0",
@@ -73,24 +79,18 @@
           "away": "Colón",
           "score": "0-1",
           "meta": "resultado"
-        },
-        {
-          "home": "Global",
-          "away": "Dep. Madryn",
-          "score": "0-0",
-          "meta": "resultado"
         }
       ],
       "next": [
         {
           "home": "00\nColón",
           "away": "Tristan Suárez",
-          "meta": "próximo · 06:00"
+          "meta": "próximo · 09:00"
         },
         {
           "home": "Global 0",
           "away": "0\nDep. Madryn",
-          "meta": "próximo · 06:00"
+          "meta": "próximo · 09:00"
         }
       ]
     },

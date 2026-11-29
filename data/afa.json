@@ -1,53 +1,25 @@
 {
-  "generated_at": "2026-11-28T19:14:48.085667+00:00",
+  "generated_at": "2026-11-29T01:44:35.472615+00:00",
   "leagues": {
     "liga-arg": {
-      "results": [],
-      "next": [
+      "results": [
         {
-          "home": "00\nVélez",
-          "away": "Independiente",
-          "meta": "próximo · 19:00"
-        },
+          "home": "Independiente\n45'\nInstituto",
+          "away": "River",
+          "score": "0-1",
+          "meta": "resultado"
+        }
+      ],
+      "next": [
         {
           "home": "00\nCentral",
           "away": "Barracas",
-          "meta": "próximo · 17:30"
+          "meta": "próximo · 15:30"
         }
       ]
     },
     "nacional": {
       "results": [
-        {
-          "home": "11\nFinal\nAtlanta",
-          "away": "Estudiantes",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nTemperley",
-          "away": "Ciudad De Bolivar",
-          "score": "1-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nColón",
-          "away": "Midland",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nDep. Madryn",
-          "away": "Maipú",
-          "score": "3-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nGimnasia y Esgrima",
-          "away": "Alte. Brown",
-          "score": "2-0",
-          "meta": "resultado"
-        },
         {
           "home": "11\nFinal\nMorón",
           "away": "Colegiales",
@@ -76,6 +48,36 @@
           "home": "Final\nColón",
           "away": "Morón",
           "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nGimnasia y Esgrima",
+          "away": "Dep. Madryn",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "11\nFinal\nGimnasia y Tiro",
+          "away": "Tristan Suárez",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "1\nGlobal",
+          "away": "Ciudad De Bolivar",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "1\nGlobal",
+          "away": "Gimnasia y Tiro",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "1\nGlobal",
+          "away": "Colón",
+          "score": "0-1",
           "meta": "resultado"
         }
       ],

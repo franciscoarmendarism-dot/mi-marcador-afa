@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:33:39.355581+00:00",
+  "generated_at": "2026-12-01T05:17:12.488450+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
@@ -21,54 +21,6 @@
     "nacional": {
       "results": [
         {
-          "home": "11\nFinal\nCiudad De Bolivar",
-          "away": "Atlanta",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nColón",
-          "away": "Morón",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nGimnasia y Esgrima",
-          "away": "Dep. Madryn",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "11\nFinal\nGimnasia y Tiro",
-          "away": "Tristan Suárez",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "1\nGlobal",
-          "away": "Ciudad De Bolivar",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "1\nGlobal",
-          "away": "Gimnasia y Tiro",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "1\nGlobal",
-          "away": "Colón",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "1\nGlobal",
-          "away": "Gimnasia y Esgrima",
-          "score": "2-2",
-          "meta": "resultado"
-        },
-        {
           "home": "Global",
           "away": "Dep. Madryn",
           "score": "0-0",
@@ -79,12 +31,12 @@
         {
           "home": "00\nDep. Madryn",
           "away": "Atlanta",
-          "meta": "próximo · 17:00"
+          "meta": "próximo · 15:00"
         },
         {
           "home": "00\nTristan Suárez",
           "away": "Colón",
-          "meta": "próximo · 16:00"
+          "meta": "próximo · 14:00"
         }
       ]
     },
@@ -142,68 +94,7 @@
       "next": []
     },
     "primerac": {
-      "results": [
-        {
-          "home": "09\nFinal\nJJ Urquiza",
-          "away": "Juventud Unida SM",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "09\nFinal\nMuñiz",
-          "away": "Sp. Barracas",
-          "score": "0-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "09\nFinal\nClaypole",
-          "away": "Central Ballester",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "09\nFinal\nMercedes",
-          "away": "Dep. Español",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "09\nFinal\nLuján",
-          "away": "Paraguayo",
-          "score": "3-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nEstrella del Sur",
-          "away": "Yupanqui",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nMuñiz",
-          "away": "Leandro N. Alem",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nJuventud Unida SM",
-          "away": "El Porvenir",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCentral Ballester",
-          "away": "Puerto Nuevo",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCañuelas",
-          "away": "Victoriano",
-          "score": "2-0",
-          "meta": "resultado"
-        }
-      ],
+      "results": [],
       "next": []
     }
   }

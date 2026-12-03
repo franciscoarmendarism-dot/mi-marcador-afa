@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-02T00:37:51.977883+00:00",
+  "generated_at": "2026-12-03T01:14:11.714474+00:00",
   "leagues": {
     "liga-arg": {
-      "results": [
+      "results": [],
+      "next": [
         {
-          "home": "Independiente\nFinal\nInstituto",
-          "away": "River",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Barracas\nEn Tiempo Extra\nBoca Jrs.",
-          "away": "Gimnasia y Esgrima La Plata",
-          "score": "1-0",
-          "meta": "resultado"
+          "home": "00\nRiver",
+          "away": "Independiente",
+          "meta": "próximo · 18:00"
         }
-      ],
-      "next": []
+      ]
     },
     "nacional": {
       "results": [
         {
+          "home": "12\nFinal\nColón",
+          "away": "Tristan Suárez",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nDep. Madryn",
+          "away": "Atlanta",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
           "home": "Global",
           "away": "Dep. Madryn",
-          "score": "0-0",
+          "score": "1-2",
           "meta": "resultado"
         },
         {
           "home": "Global",
           "away": "Colón",
-          "score": "0-0",
+          "score": "0-1",
           "meta": "resultado"
         }
       ],
       "next": [
         {
-          "home": "00\nColón",
-          "away": "Tristan Suárez",
+          "home": "Global 1",
+          "away": "2\nDep. Madryn",
           "meta": "próximo · 17:00"
-        },
-        {
-          "home": "Global 0",
-          "away": "0\nDep. Madryn",
-          "meta": "próximo · 18:00"
         }
       ]
     },

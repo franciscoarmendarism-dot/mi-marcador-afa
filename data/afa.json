@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:14:13.319558+00:00",
+  "generated_at": "2026-12-05T04:59:47.515027+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -49,51 +49,9 @@
     "metro": {
       "results": [
         {
-          "home": "11\nFinal\nArmenio",
-          "away": "Italiano",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nDalmine",
-          "away": "Camioneros",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nComu",
-          "away": "Arsenal",
-          "score": "2-3",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nReal Pilar",
-          "away": "Talleres RE",
-          "score": "2-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "0\nGlobal",
-          "away": "Armenio",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "2\nGlobal",
-          "away": "Comu",
-          "score": "6-4",
-          "meta": "resultado"
-        },
-        {
-          "home": "0\nGlobal",
-          "away": "Dalmine",
-          "score": "5-0",
-          "meta": "resultado"
-        },
-        {
           "home": "Global",
-          "away": "Real Pilar",
-          "score": "2-2",
+          "away": "Armenio",
+          "score": "0-0",
           "meta": "resultado"
         }
       ],

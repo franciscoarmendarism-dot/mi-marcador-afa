@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-06T14:49:42.402359+00:00",
+  "generated_at": "2026-12-06T22:08:58.179428+00:00",
   "leagues": {
     "liga-arg": {
-      "results": [],
+      "results": [
+        {
+          "home": "12\n7'\nRiver",
+          "away": "Independiente",
+          "score": "0-0",
+          "meta": "resultado"
+        }
+      ],
       "next": [
         {
-          "home": "00\nRiver",
-          "away": "Independiente",
-          "meta": "próximo · 17:00"
+          "home": "12\n7'\nRiver\n0",
+          "away": "0\nIndependiente",
+          "meta": "próximo · 19:00"
         }
       ]
     },
@@ -26,7 +33,7 @@
           "meta": "resultado"
         },
         {
-          "home": "Global",
+          "home": "0\nGlobal",
           "away": "Dep. Madryn",
           "score": "1-2",
           "meta": "resultado"
@@ -40,9 +47,9 @@
       ],
       "next": [
         {
-          "home": "Global 1",
+          "home": "0\nGlobal 1",
           "away": "2\nDep. Madryn",
-          "meta": "próximo · 16:00"
+          "meta": "próximo · 18:00"
         }
       ]
     },
@@ -58,7 +65,14 @@
       "next": []
     },
     "primerac": {
-      "results": [],
+      "results": [
+        {
+          "home": "12\nFinal\nEstrella del Sur",
+          "away": "Berazategui",
+          "score": "0-1",
+          "meta": "resultado"
+        }
+      ],
       "next": []
     }
   }

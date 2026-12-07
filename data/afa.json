@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-06T22:08:58.179428+00:00",
+  "generated_at": "2026-12-07T04:58:28.693812+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
         {
-          "home": "12\n7'\nRiver",
+          "home": "12\nFinal\nRiver",
           "away": "Independiente",
-          "score": "0-0",
+          "score": "6-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCentral",
+          "away": "Boca Jrs.",
+          "score": "2-0",
           "meta": "resultado"
         }
       ],
-      "next": [
-        {
-          "home": "12\n7'\nRiver\n0",
-          "away": "0\nIndependiente",
-          "meta": "próximo · 19:00"
-        }
-      ]
+      "next": []
     },
     "nacional": {
       "results": [
@@ -33,25 +33,19 @@
           "meta": "resultado"
         },
         {
-          "home": "0\nGlobal",
+          "home": "1\nGlobal",
           "away": "Dep. Madryn",
-          "score": "1-2",
+          "score": "2-3",
           "meta": "resultado"
         },
         {
-          "home": "Global",
+          "home": "1\nGlobal",
           "away": "Colón",
-          "score": "0-1",
+          "score": "1-2",
           "meta": "resultado"
         }
       ],
-      "next": [
-        {
-          "home": "0\nGlobal 1",
-          "away": "2\nDep. Madryn",
-          "meta": "próximo · 18:00"
-        }
-      ]
+      "next": []
     },
     "metro": {
       "results": [

@@ -1,47 +1,16 @@
 {
-  "generated_at": "2026-12-07T17:46:21.701048+00:00",
+  "generated_at": "2026-12-08T05:52:11.279708+00:00",
   "leagues": {
     "liga-arg": {
-      "results": [
-        {
-          "home": "12\nFinal\nRiver",
-          "away": "Independiente",
-          "score": "6-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCentral",
-          "away": "Boca Jrs.",
-          "score": "2-0",
-          "meta": "resultado"
-        }
-      ],
+      "results": [],
       "next": []
     },
     "nacional": {
       "results": [
         {
-          "home": "12\nFinal\nColón",
-          "away": "Tristan Suárez",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nDep. Madryn",
-          "away": "Atlanta",
-          "score": "2-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "1\nGlobal",
-          "away": "Dep. Madryn",
-          "score": "2-3",
-          "meta": "resultado"
-        },
-        {
-          "home": "1\nGlobal",
+          "home": "Global",
           "away": "Colón",
-          "score": "1-2",
+          "score": "0-0",
           "meta": "resultado"
         }
       ],
@@ -61,9 +30,63 @@
     "primerac": {
       "results": [
         {
-          "home": "12\nFinal\nEstrella del Sur",
-          "away": "Berazategui",
+          "home": "09\nFinal\nClaypole",
+          "away": "Central Ballester",
           "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nMercedes",
+          "away": "Dep. Español",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nLuján",
+          "away": "Paraguayo",
+          "score": "3-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nEstrella del Sur",
+          "away": "Yupanqui",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nMuñiz",
+          "away": "Leandro N. Alem",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nJuventud Unida SM",
+          "away": "El Porvenir",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCentral Ballester",
+          "away": "Puerto Nuevo",
+          "score": "2-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCañuelas",
+          "away": "Victoriano",
+          "score": "2-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nBerazategui",
+          "away": "CA Atlas",
+          "score": "2-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCA Lugano",
+          "away": "Leones de Rosario FC",
+          "score": "0-0",
           "meta": "resultado"
         }
       ],

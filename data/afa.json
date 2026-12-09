@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:27:44.823198+00:00",
+  "generated_at": "2026-12-09T02:59:34.947225+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -29,12 +29,6 @@
     },
     "primerac": {
       "results": [
-        {
-          "home": "09\nFinal\nClaypole",
-          "away": "Central Ballester",
-          "score": "0-1",
-          "meta": "resultado"
-        },
         {
           "home": "09\nFinal\nMercedes",
           "away": "Dep. Español",
@@ -86,6 +80,12 @@
         {
           "home": "Final\nCA Lugano",
           "away": "Leones de Rosario FC",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nJJ Urquiza",
+          "away": "Lamadrid",
           "score": "0-0",
           "meta": "resultado"
         }

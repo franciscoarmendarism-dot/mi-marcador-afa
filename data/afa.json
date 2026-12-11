@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:13:10.914703+00:00",
+  "generated_at": "2026-12-11T02:08:31.257047+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -29,12 +29,6 @@
     },
     "primerac": {
       "results": [
-        {
-          "home": "09\nFinal\nMercedes",
-          "away": "Dep. Español",
-          "score": "1-1",
-          "meta": "resultado"
-        },
         {
           "home": "09\nFinal\nLuján",
           "away": "Paraguayo",
@@ -87,6 +81,12 @@
           "home": "09\nFinal\nJJ Urquiza",
           "away": "Lamadrid",
           "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCambaceres",
+          "away": "Sp. Barracas",
+          "score": "1-0",
           "meta": "resultado"
         }
       ],

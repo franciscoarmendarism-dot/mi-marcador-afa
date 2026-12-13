@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:49:34.892281+00:00",
+  "generated_at": "2026-12-13T03:27:22.288859+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -30,54 +30,6 @@
     "primerac": {
       "results": [
         {
-          "home": "09\nFinal\nLuján",
-          "away": "Paraguayo",
-          "score": "3-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nEstrella del Sur",
-          "away": "Yupanqui",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nMuñiz",
-          "away": "Leandro N. Alem",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nJuventud Unida SM",
-          "away": "El Porvenir",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCentral Ballester",
-          "away": "Puerto Nuevo",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCañuelas",
-          "away": "Victoriano",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nBerazategui",
-          "away": "CA Atlas",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCA Lugano",
-          "away": "Leones de Rosario FC",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
           "home": "09\nFinal\nJJ Urquiza",
           "away": "Lamadrid",
           "score": "0-0",
@@ -87,6 +39,54 @@
           "home": "Final\nCambaceres",
           "away": "Sp. Barracas",
           "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCentral Córdoba",
+          "away": "Argentino Rosario",
+          "score": "3-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nFenix",
+          "away": "Centro Español",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nClaypole",
+          "away": "Sacachispas",
+          "score": "2-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nCambaceres",
+          "away": "JJ Urquiza",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nJuventud Unida SM",
+          "away": "Centro Español",
+          "score": "2-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nArgentino Rosario",
+          "away": "Berazategui",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nLuján",
+          "away": "CA Atlas",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nPuerto Nuevo",
+          "away": "Paraguayo",
+          "score": "2-3",
           "meta": "resultado"
         }
       ],

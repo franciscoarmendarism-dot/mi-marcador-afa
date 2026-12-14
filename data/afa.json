@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:32:45.099401+00:00",
+  "generated_at": "2026-12-14T09:14:28.399377+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -8,9 +8,15 @@
     "nacional": {
       "results": [
         {
+          "home": "12\nFinal\nColón",
+          "away": "Dep. Madryn",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
           "home": "Global",
           "away": "Colón",
-          "score": "0-0",
+          "score": "1-1",
           "meta": "resultado"
         }
       ],
@@ -19,9 +25,15 @@
     "metro": {
       "results": [
         {
+          "home": "12\nFinal\nCamioneros",
+          "away": "Arsenal",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
           "home": "Global",
-          "away": "Armenio",
-          "score": "0-0",
+          "away": "Camioneros",
+          "score": "1-0",
           "meta": "resultado"
         }
       ],
@@ -29,24 +41,6 @@
     },
     "primerac": {
       "results": [
-        {
-          "home": "09\nFinal\nJJ Urquiza",
-          "away": "Lamadrid",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCambaceres",
-          "away": "Sp. Barracas",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCentral Córdoba",
-          "away": "Argentino Rosario",
-          "score": "3-0",
-          "meta": "resultado"
-        },
         {
           "home": "09\nFinal\nFenix",
           "away": "Centro Español",
@@ -87,6 +81,24 @@
           "home": "09\nFinal\nPuerto Nuevo",
           "away": "Paraguayo",
           "score": "2-3",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nLeandro N. Alem",
+          "away": "Mercedes",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCA Lugano",
+          "away": "Estrella del Sur",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nLamadrid",
+          "away": "Leones de Rosario FC",
+          "score": "1-1",
           "meta": "resultado"
         }
       ],

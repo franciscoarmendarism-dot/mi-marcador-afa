@@ -1,8 +1,69 @@
 {
-  "generated_at": "2026-12-15T09:02:54.818688+00:00",
+  "generated_at": "2026-12-16T05:21:27.134236+00:00",
   "leagues": {
     "liga-arg": {
-      "results": [],
+      "results": [
+        {
+          "home": "10\nFinal\nAtl. Tucumán",
+          "away": "Barracas",
+          "score": "2-3",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nHuracán",
+          "away": "Aldosivi",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nTalleres",
+          "away": "Belgrano",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nArgentinos",
+          "away": "Tigre",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nEstudiantes",
+          "away": "Racing",
+          "score": "1-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nRiestra",
+          "away": "Central Córdoba",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nVélez",
+          "away": "Platense",
+          "score": "2-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nEstudiantes",
+          "away": "Gimnasia y Esgrima",
+          "score": "3-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nBanfield",
+          "away": "Central",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nAldosivi",
+          "away": "Sarmiento",
+          "score": "1-3",
+          "meta": "resultado"
+        }
+      ],
       "next": []
     },
     "nacional": {
@@ -41,12 +102,6 @@
     },
     "primerac": {
       "results": [
-        {
-          "home": "09\nFinal\nClaypole",
-          "away": "Sacachispas",
-          "score": "2-0",
-          "meta": "resultado"
-        },
         {
           "home": "09\nFinal\nCambaceres",
           "away": "JJ Urquiza",
@@ -99,6 +154,12 @@
           "home": "09\nFinal\nSacachispas",
           "away": "Victoriano",
           "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nSp. Barracas",
+          "away": "Cañuelas",
+          "score": "0-2",
           "meta": "resultado"
         }
       ],

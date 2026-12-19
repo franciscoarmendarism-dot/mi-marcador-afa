@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:47:49.857168+00:00",
+  "generated_at": "2026-12-19T18:57:17.411396+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
@@ -101,69 +101,9 @@
       "next": []
     },
     "primerac": {
-      "results": [
-        {
-          "home": "09\nFinal\nJuventud Unida SM",
-          "away": "Centro Español",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nArgentino Rosario",
-          "away": "Berazategui",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLuján",
-          "away": "CA Atlas",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "09\nFinal\nPuerto Nuevo",
-          "away": "Paraguayo",
-          "score": "2-3",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLeandro N. Alem",
-          "away": "Mercedes",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCA Lugano",
-          "away": "Estrella del Sur",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLamadrid",
-          "away": "Leones de Rosario FC",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "09\nFinal\nSacachispas",
-          "away": "Victoriano",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nSp. Barracas",
-          "away": "Cañuelas",
-          "score": "0-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nFenix",
-          "away": "Muñiz",
-          "score": "1-0",
-          "meta": "resultado"
-        }
-      ],
-      "next": []
+      "results": [],
+      "next": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.promiedos.com.ar/league/primera-c/ffjb\", waiting until \"networkidle\"\n"
     }
   }
 }

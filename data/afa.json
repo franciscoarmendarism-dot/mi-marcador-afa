@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:37:52.404657+00:00",
+  "generated_at": "2026-12-20T02:41:37.018382+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
@@ -103,24 +103,6 @@
     "primerac": {
       "results": [
         {
-          "home": "09\nFinal\nJuventud Unida SM",
-          "away": "Centro Español",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nArgentino Rosario",
-          "away": "Berazategui",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLuján",
-          "away": "CA Atlas",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
           "home": "09\nFinal\nPuerto Nuevo",
           "away": "Paraguayo",
           "score": "2-3",
@@ -160,6 +142,24 @@
           "home": "Final\nFenix",
           "away": "Muñiz",
           "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nEl Porvenir",
+          "away": "Dep. Español",
+          "score": "0-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCentral Ballester",
+          "away": "Central Córdoba",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nClaypole",
+          "away": "Yupanqui",
+          "score": "2-1",
           "meta": "resultado"
         }
       ],

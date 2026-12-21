@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:58:38.346643+00:00",
+  "generated_at": "2026-12-21T00:00:11.468935+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
@@ -69,15 +69,63 @@
     "nacional": {
       "results": [
         {
-          "home": "12\nFinal\nColón",
-          "away": "Dep. Madryn",
-          "score": "1-1",
+          "home": "10\nFinal\nGüemes",
+          "away": "Colegiales",
+          "score": "0-1",
           "meta": "resultado"
         },
         {
-          "home": "2\nGlobal",
-          "away": "Colón",
-          "score": "4-3",
+          "home": "Final\nChaco For Ever",
+          "away": "Defensores",
+          "score": "2-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nAtlético Rafaela",
+          "away": "Atlanta",
+          "score": "2-3",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nGodoy Cruz",
+          "away": "Los Andes",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nChicago",
+          "away": "Maipú",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nColegiales",
+          "away": "Tristan Suárez",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nAlmagro",
+          "away": "Chacarita",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nQuilmes",
+          "away": "Agropecuario",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nMidland",
+          "away": "Atlético Rafaela",
+          "score": "4-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nDep. Madryn",
+          "away": "Chaco For Ever",
+          "score": "1-2",
           "meta": "resultado"
         }
       ],
@@ -94,7 +142,7 @@
         {
           "home": "Global",
           "away": "Camioneros",
-          "score": "1-0",
+          "score": "1-1",
           "meta": "resultado"
         }
       ],
@@ -102,30 +150,6 @@
     },
     "primerac": {
       "results": [
-        {
-          "home": "09\nFinal\nPuerto Nuevo",
-          "away": "Paraguayo",
-          "score": "2-3",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLeandro N. Alem",
-          "away": "Mercedes",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCA Lugano",
-          "away": "Estrella del Sur",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLamadrid",
-          "away": "Leones de Rosario FC",
-          "score": "1-1",
-          "meta": "resultado"
-        },
         {
           "home": "09\nFinal\nSacachispas",
           "away": "Victoriano",
@@ -159,6 +183,30 @@
         {
           "home": "Final\nClaypole",
           "away": "Yupanqui",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nMercedes",
+          "away": "Puerto Nuevo",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nEstrella del Sur",
+          "away": "Argentino Rosario",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nVictoriano",
+          "away": "Juventud Unida SM",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCentral Córdoba",
+          "away": "Claypole",
           "score": "2-1",
           "meta": "resultado"
         }

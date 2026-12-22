@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:17:34.794675+00:00",
+  "generated_at": "2026-12-22T04:42:44.370352+00:00",
   "leagues": {
     "liga-arg": {
       "results": [
@@ -151,42 +151,6 @@
     "primerac": {
       "results": [
         {
-          "home": "09\nFinal\nSacachispas",
-          "away": "Victoriano",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nSp. Barracas",
-          "away": "Cañuelas",
-          "score": "0-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nFenix",
-          "away": "Muñiz",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nEl Porvenir",
-          "away": "Dep. Español",
-          "score": "0-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nCentral Ballester",
-          "away": "Central Córdoba",
-          "score": "0-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nClaypole",
-          "away": "Yupanqui",
-          "score": "2-1",
-          "meta": "resultado"
-        },
-        {
           "home": "09\nFinal\nMercedes",
           "away": "Puerto Nuevo",
           "score": "1-0",
@@ -208,6 +172,42 @@
           "home": "Final\nCentral Córdoba",
           "away": "Claypole",
           "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nParaguayo",
+          "away": "CA Lugano",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nDep. Español",
+          "away": "Central Ballester",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nYupanqui",
+          "away": "Lamadrid",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nBerazategui",
+          "away": "Sacachispas",
+          "score": "3-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCañuelas",
+          "away": "Fenix",
+          "score": "2-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCA Atlas",
+          "away": "Sp. Barracas",
+          "score": "1-1",
           "meta": "resultado"
         }
       ],

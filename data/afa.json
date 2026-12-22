@@ -1,70 +1,60 @@
 {
-  "generated_at": "2026-12-22T13:06:29.388507+00:00",
+  "generated_at": "2026-12-22T20:37:39.725048+00:00",
   "leagues": {
     "liga-arg": {
-      "results": [
+      "results": [],
+      "next": [
         {
-          "home": "10\nFinal\nAtl. Tucumán",
-          "away": "Barracas",
-          "score": "2-3",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nHuracán",
-          "away": "Aldosivi",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nTalleres",
-          "away": "Belgrano",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nArgentinos",
-          "away": "Tigre",
-          "score": "2-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nEstudiantes",
-          "away": "Racing",
-          "score": "1-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nRiestra",
-          "away": "Central Córdoba",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nVélez",
-          "away": "Platense",
-          "score": "2-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nEstudiantes",
+          "home": "00\nArgentinos",
           "away": "Gimnasia y Esgrima",
-          "score": "3-0",
-          "meta": "resultado"
+          "meta": "próximo · 09:00"
         },
         {
-          "home": "Final\nBanfield",
-          "away": "Central",
-          "score": "1-1",
-          "meta": "resultado"
+          "home": "Racing",
+          "away": "Godoy Cruz",
+          "meta": "próximo · 09:00"
         },
         {
-          "home": "10\nFinal\nAldosivi",
-          "away": "Sarmiento",
-          "score": "1-3",
-          "meta": "resultado"
+          "home": "River",
+          "away": "Gimnasia y Esgrima La Plata",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Unión",
+          "away": "Belgrano",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Lanús",
+          "away": "San Lorenzo",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Newell's",
+          "away": "Barracas",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Central Córdoba",
+          "away": "Defensa",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Independiente Rivadavia",
+          "away": "Platense",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Dep. Madryn",
+          "away": "Independiente",
+          "meta": "próximo · 09:00"
+        },
+        {
+          "home": "Estudiantes",
+          "away": "Boca Jrs.",
+          "meta": "próximo · 09:00"
         }
-      ],
-      "next": []
+      ]
     },
     "nacional": {
       "results": [

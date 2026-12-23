@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:37:39.725048+00:00",
+  "generated_at": "2026-12-23T00:51:42.740538+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -7,52 +7,52 @@
         {
           "home": "00\nArgentinos",
           "away": "Gimnasia y Esgrima",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Racing",
           "away": "Godoy Cruz",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "River",
           "away": "Gimnasia y Esgrima La Plata",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Unión",
           "away": "Belgrano",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Lanús",
           "away": "San Lorenzo",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Newell's",
           "away": "Barracas",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Central Córdoba",
           "away": "Defensa",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Independiente Rivadavia",
           "away": "Platense",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Dep. Madryn",
           "away": "Independiente",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Estudiantes",
           "away": "Boca Jrs.",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         }
       ]
     },
@@ -124,14 +124,62 @@
     "metro": {
       "results": [
         {
-          "home": "12\nFinal\nCamioneros",
-          "away": "Arsenal",
+          "home": "09\nFinal\nItuzaingó",
+          "away": "CADU",
           "score": "0-1",
           "meta": "resultado"
         },
         {
-          "home": "Global",
+          "home": "Final\nExcursionistas",
+          "away": "Real Pilar",
+          "score": "3-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "1\nSan Carlos\nFinal\nArsenal",
+          "away": "Liniers",
+          "score": "2-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nBrown de Adrogué",
           "away": "Camioneros",
+          "score": "3-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nArmenio",
+          "away": "Merlo",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nLaferrere",
+          "away": "Italiano",
+          "score": "1-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nDalmine",
+          "away": "UAI Urquiza",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nArg. de Quilmes",
+          "away": "Comu",
+          "score": "0-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "09\nFinal\nFlandria",
+          "away": "Dock Sud",
+          "score": "1-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nCADU",
+          "away": "Arg. de Quilmes",
           "score": "1-1",
           "meta": "resultado"
         }

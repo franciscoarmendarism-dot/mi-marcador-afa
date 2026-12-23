@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:18:56.146938+00:00",
+  "generated_at": "2026-12-23T18:21:12.092667+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -7,119 +7,170 @@
         {
           "home": "00\nArgentinos",
           "away": "Gimnasia y Esgrima",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Racing",
           "away": "Godoy Cruz",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "River",
           "away": "Gimnasia y Esgrima La Plata",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Unión",
           "away": "Belgrano",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Lanús",
           "away": "San Lorenzo",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Newell's",
           "away": "Barracas",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Central Córdoba",
           "away": "Defensa",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Independiente Rivadavia",
           "away": "Platense",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Dep. Madryn",
           "away": "Independiente",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Estudiantes",
           "away": "Boca Jrs.",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         }
       ]
     },
     "nacional": {
       "results": [
         {
-          "home": "10\nFinal\nGüemes",
-          "away": "Colegiales",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nChaco For Ever",
+          "home": "10\nFinal\nSan Telmo",
           "away": "Defensores",
-          "score": "2-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nAtlético Rafaela",
-          "away": "Atlanta",
-          "score": "2-3",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nGodoy Cruz",
-          "away": "Los Andes",
-          "score": "2-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nChicago",
-          "away": "Maipú",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nColegiales",
-          "away": "Tristan Suárez",
           "score": "0-0",
           "meta": "resultado"
         },
         {
-          "home": "Final\nAlmagro",
-          "away": "Chacarita",
-          "score": "2-1",
+          "home": "10\nFinal\nAlmagro",
+          "away": "Tristan Suárez",
+          "score": "1-1",
           "meta": "resultado"
         },
         {
-          "home": "Final\nQuilmes",
-          "away": "Agropecuario",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nMidland",
-          "away": "Atlético Rafaela",
-          "score": "4-0",
+          "home": "Final\nFerro",
+          "away": "Chaco For Ever",
+          "score": "0-3",
           "meta": "resultado"
         },
         {
           "home": "Final\nDep. Madryn",
-          "away": "Chaco For Ever",
-          "score": "1-2",
+          "away": "San Telmo",
+          "score": "4-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nColegiales",
+          "away": "Atlético Rafaela",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nCiudad De Bolivar",
+          "away": "Colón",
+          "score": "0-2",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nAlte. Brown",
+          "away": "Morón",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nEstudiantes",
+          "away": "Los Andes",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "2\nAll Boys\nFinal\nTemperley",
+          "away": "Chacarita",
+          "score": "0-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nPatronato",
+          "away": "Agropecuario",
+          "score": "0-2",
           "meta": "resultado"
         }
       ],
-      "next": []
+      "next": [
+        {
+          "home": "00\nSan Telmo",
+          "away": "Midland",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "Gimnasia y Tiro",
+          "away": "Colón",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "Chacarita",
+          "away": "Maipú",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "Estudiantes",
+          "away": "Colegiales",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "Estudiantes",
+          "away": "Defensores",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "Cipolletti",
+          "away": "Atlético Rafaela",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "00\nCiudad De Bolivar",
+          "away": "Los Andes",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "Temperley",
+          "away": "Agropecuario",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "00\nAldosivi",
+          "away": "CA Mitre",
+          "meta": "próximo · 08:00"
+        },
+        {
+          "home": "00\nExcursionistas",
+          "away": "Morón",
+          "meta": "próximo · 08:00"
+        }
+      ]
     },
     "metro": {
       "results": [

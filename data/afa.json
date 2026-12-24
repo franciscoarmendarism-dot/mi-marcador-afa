@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:35:57.907439+00:00",
+  "generated_at": "2026-12-24T18:00:30.236972+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -7,58 +7,109 @@
         {
           "home": "00\nArgentinos",
           "away": "Gimnasia y Esgrima",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Racing",
           "away": "Godoy Cruz",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "River",
           "away": "Gimnasia y Esgrima La Plata",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Unión",
           "away": "Belgrano",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Lanús",
           "away": "San Lorenzo",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Newell's",
           "away": "Barracas",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Central Córdoba",
           "away": "Defensa",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Independiente Rivadavia",
           "away": "Platense",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Dep. Madryn",
           "away": "Independiente",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         },
         {
           "home": "Estudiantes",
           "away": "Boca Jrs.",
-          "meta": "próximo · 09:00"
+          "meta": "próximo · 11:00"
         }
       ]
     },
     "nacional": {
       "results": [],
-      "next": []
+      "next": [
+        {
+          "home": "00\nSan Telmo",
+          "away": "Midland",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Gimnasia y Tiro",
+          "away": "Colón",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Chacarita",
+          "away": "Maipú",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Estudiantes",
+          "away": "Colegiales",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Estudiantes",
+          "away": "Defensores",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Cipolletti",
+          "away": "Atlético Rafaela",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "00\nCiudad De Bolivar",
+          "away": "Los Andes",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Temperley",
+          "away": "Agropecuario",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "00\nAldosivi",
+          "away": "CA Mitre",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "00\nExcursionistas",
+          "away": "Morón",
+          "meta": "próximo · 11:00"
+        }
+      ]
     },
     "metro": {
       "results": [],

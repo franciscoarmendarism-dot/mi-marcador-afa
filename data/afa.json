@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:00:30.236972+00:00",
+  "generated_at": "2026-12-25T00:56:48.605723+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -113,7 +113,48 @@
     },
     "metro": {
       "results": [],
-      "next": []
+      "next": [
+        {
+          "home": "00\nSan Miguel",
+          "away": "San Carlos",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Arg. de Quilmes",
+          "away": "Flandria",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "00\nChicago",
+          "away": "Camioneros",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Talleres RE",
+          "away": "CADU",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "00\nBrown de Adrogué",
+          "away": "Armenio",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Dalmine",
+          "away": "Dock Sud",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Liniers",
+          "away": "Comu",
+          "meta": "próximo · 11:00"
+        },
+        {
+          "home": "Merlo",
+          "away": "Laferrere",
+          "meta": "próximo · 11:00"
+        }
+      ]
     },
     "primerac": {
       "results": [

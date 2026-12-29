@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:46:51.134886+00:00",
+  "generated_at": "2026-12-29T05:09:56.264073+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -159,24 +159,6 @@
     "primerac": {
       "results": [
         {
-          "home": "09\nFinal\nCentro Español",
-          "away": "Cambaceres",
-          "score": "2-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nJJ Urquiza",
-          "away": "Leandro N. Alem",
-          "score": "1-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLeones de Rosario FC",
-          "away": "Luján",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
           "home": "09\nFinal\nMuñiz",
           "away": "El Porvenir",
           "score": "3-2",
@@ -216,6 +198,24 @@
           "home": "Final\nCentral Córdoba",
           "away": "Yupanqui",
           "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "10\nFinal\nParaguayo",
+          "away": "Mercedes",
+          "score": "1-1",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nLuján",
+          "away": "Lamadrid",
+          "score": "1-0",
+          "meta": "resultado"
+        },
+        {
+          "home": "Final\nEl Porvenir",
+          "away": "Cañuelas",
+          "score": "1-1",
           "meta": "resultado"
         }
       ],

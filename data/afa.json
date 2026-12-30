@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:19:00.563099+00:00",
+  "generated_at": "2026-12-30T23:53:21.670353+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -157,69 +157,59 @@
       ]
     },
     "primerac": {
-      "results": [
+      "results": [],
+      "next": [
         {
-          "home": "10\nFinal\nCambaceres",
-          "away": "Victoriano",
-          "score": "0-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nJuventud Unida SM",
-          "away": "Berazategui",
-          "score": "3-2",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nPuerto Nuevo",
-          "away": "JJ Urquiza",
-          "score": "1-4",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nSacachispas",
+          "home": "00\nLamadrid",
           "away": "Estrella del Sur",
-          "score": "0-0",
-          "meta": "resultado"
+          "meta": "próximo · 12:00"
         },
         {
-          "home": "Final\nCA Lugano",
+          "home": "Leandro N. Alem",
+          "away": "Victoriano",
+          "meta": "próximo · 12:00"
+        },
+        {
+          "home": "Central Córdoba",
+          "away": "Central Ballester",
+          "meta": "próximo · 12:00"
+        },
+        {
+          "home": "El Porvenir",
+          "away": "CA Atlas",
+          "meta": "próximo · 12:00"
+        },
+        {
+          "home": "Puerto Nuevo",
+          "away": "Barrancas",
+          "meta": "próximo · 12:00"
+        },
+        {
+          "home": "Ituzaingó",
+          "away": "CA Lugano",
+          "meta": "próximo · 12:00"
+        },
+        {
+          "home": "Yupanqui",
+          "away": "Centro Español",
+          "meta": "próximo · 12:00"
+        },
+        {
+          "home": "Sp. Barracas",
           "away": "Argentino Rosario",
-          "score": "2-3",
-          "meta": "resultado"
+          "meta": "próximo · 12:00"
         },
         {
-          "home": "Final\nCentral Córdoba",
-          "away": "Yupanqui",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "10\nFinal\nParaguayo",
-          "away": "Mercedes",
-          "score": "1-1",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nLuján",
-          "away": "Lamadrid",
-          "score": "1-0",
-          "meta": "resultado"
-        },
-        {
-          "home": "Final\nEl Porvenir",
+          "home": "UAI Urquiza",
           "away": "Cañuelas",
-          "score": "1-1",
-          "meta": "resultado"
+          "meta": "próximo · 12:00"
         },
         {
-          "home": "Final\nSp. Barracas",
-          "away": "Leones de Rosario FC",
-          "score": "0-2",
-          "meta": "resultado"
+          "home": "Dep. Español",
+          "away": "Mercedes",
+          "meta": "próximo · 12:00"
         }
-      ],
-      "next": []
+      ]
     }
   }
 }

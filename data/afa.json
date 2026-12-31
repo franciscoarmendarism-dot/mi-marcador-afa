@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:28:46.258466+00:00",
+  "generated_at": "2026-12-31T09:57:06.166703+00:00",
   "leagues": {
     "liga-arg": {
       "results": [],
@@ -160,8 +160,53 @@
       "results": [],
       "next": [
         {
-          "home": "00\nEl Porvenir",
+          "home": "00\nDep. Español",
+          "away": "Ituzaingó",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "El Porvenir",
           "away": "Leones de Rosario FC",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "Barrancas",
+          "away": "Claypole",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "JJ Urquiza",
+          "away": "Central Córdoba",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "Cañuelas",
+          "away": "Fenix",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "Juventud Unida SM",
+          "away": "Cambaceres",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "Centro Español",
+          "away": "Sacachispas",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "Estrella del Sur",
+          "away": "Leandro N. Alem",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "CA Atlas",
+          "away": "Puerto Nuevo",
+          "meta": "próximo · 10:00"
+        },
+        {
+          "home": "Mercedes",
+          "away": "Victoriano",
           "meta": "próximo · 10:00"
         }
       ]
